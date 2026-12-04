@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram id="C5RBs43oDa-KdzZeNtuy" name="第 1 页">
-    <mxGraphModel dx="808" dy="1712" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="674" dy="1622" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="WIyWlLk6GJQsqaUBKTNV-0" />
         <mxCell id="WIyWlLk6GJQsqaUBKTNV-1" parent="WIyWlLk6GJQsqaUBKTNV-0" />
@@ -68,8 +68,11 @@
         <mxCell id="OF8VbnoOVZITupP0d2yt-0" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="预处理" vertex="1">
           <mxGeometry height="50" width="100" x="240" y="160" as="geometry" />
         </mxCell>
-        <mxCell id="OF8VbnoOVZITupP0d2yt-3" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1;fillWeight=4;hachureGap=8;hachureAngle=45;fillColor=none;strokeColor=#808080;multiple=0;glass=0;shadow=0;roundedPerimeter=1;dashed=1;" value="gee snap" vertex="1">
-          <mxGeometry height="30" width="60" x="370" y="135" as="geometry" />
+        <mxCell id="OF8VbnoOVZITupP0d2yt-3" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1;fillWeight=4;hachureGap=8;hachureAngle=45;fillColor=#f8cecc;strokeColor=#b85450;multiple=0;glass=0;shadow=0;roundedPerimeter=1;dashed=1;" value="这次先gee处理，后续再学习snap精细处理或有要求" vertex="1">
+          <mxGeometry height="55" width="160" x="360" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="OF8VbnoOVZITupP0d2yt-6" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1;fillWeight=4;hachureGap=8;hachureAngle=45;fillColor=none;strokeColor=#808080;multiple=0;glass=0;shadow=0;roundedPerimeter=1;dashed=1;" value="研究区边界&lt;div&gt;xm缓冲区边界&lt;/div&gt;&lt;div&gt;最终渔网&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="110" x="290" y="-20" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
