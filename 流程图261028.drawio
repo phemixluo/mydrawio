@@ -5,13 +5,13 @@
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="YvLyv55reIsuuTZ2vfef-39" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=7;dashed=1;dashPattern=8 8;fillColor=light-dark(#ebebeb, #1a1a1a);strokeColor=#666666;fontColor=#333333;" value="" vertex="1">
-          <mxGeometry height="71" width="410" x="1400" y="260" as="geometry" />
+          <mxGeometry height="71" width="280" x="1400" y="260" as="geometry" />
         </mxCell>
         <mxCell id="YvLyv55reIsuuTZ2vfef-38" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=7;dashed=1;dashPattern=8 8;fillColor=light-dark(#ebebeb, #1a1a1a);strokeColor=#666666;fontColor=#333333;" value="" vertex="1">
           <mxGeometry height="191" width="300" x="1390" y="364" as="geometry" />
         </mxCell>
         <mxCell id="YvLyv55reIsuuTZ2vfef-37" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=7;dashed=1;dashPattern=8 8;fillColor=light-dark(#ebebeb, #1a1a1a);strokeColor=#666666;fontColor=#333333;" value="" vertex="1">
-          <mxGeometry height="71" width="410" x="970" y="260" as="geometry" />
+          <mxGeometry height="71" width="270" x="970" y="260" as="geometry" />
         </mxCell>
         <mxCell id="YvLyv55reIsuuTZ2vfef-36" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=7;dashed=1;dashPattern=8 8;fillColor=light-dark(#EBEBEB,#512D2B);strokeColor=#b85450;fillStyle=auto;" value="" vertex="1">
           <mxGeometry height="191" width="300" x="970" y="364" as="geometry" />
