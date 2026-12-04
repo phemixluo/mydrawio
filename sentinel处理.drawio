@@ -78,7 +78,7 @@
           <mxGeometry height="50" width="100" x="-20" y="280" as="geometry" />
         </mxCell>
         <mxCell id="OF8VbnoOVZITupP0d2yt-8" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1;fillWeight=4;hachureGap=8;hachureAngle=45;fillColor=none;strokeColor=#808080;multiple=0;glass=0;shadow=0;roundedPerimeter=1;dashed=1;" value="特征计算细节" vertex="1">
-          <mxGeometry height="55" width="160" x="-50" y="490" as="geometry" />
+          <mxGeometry height="55" width="160" x="-50" y="400" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
