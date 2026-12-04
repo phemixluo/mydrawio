@@ -434,6 +434,12 @@
         <mxCell id="YvLyv55reIsuuTZ2vfef-33" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="研究区森林AGB" vertex="1">
           <mxGeometry height="50" width="100" x="1860" y="272.5" as="geometry" />
         </mxCell>
+        <mxCell id="5HquVbr83Sy2xdGSU_ws-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1;fillWeight=4;hachureGap=8;hachureAngle=45;fillColor=none;strokeColor=#808080;multiple=0;glass=0;shadow=0;roundedPerimeter=1;dashed=1;" value="border均在AGB" vertex="1">
+          <mxGeometry height="30" width="120" x="985" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="5HquVbr83Sy2xdGSU_ws-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1;fillWeight=4;hachureGap=8;hachureAngle=45;fillColor=none;strokeColor=#808080;multiple=0;glass=0;shadow=0;roundedPerimeter=1;dashed=1;" value="manual对应fishnet02" vertex="1">
+          <mxGeometry height="30" width="100" x="1138" y="730" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
