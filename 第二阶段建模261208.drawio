@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="第 1 页" id="ai0PRbPpRa5seTfCjvii">
-    <mxGraphModel dx="1169" dy="786" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+    <mxGraphModel dx="1207" dy="786" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -18,7 +18,7 @@
         <mxCell id="zFA_IR2bCN7L6NYh_0qp-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontStyle=0;strokeWidth=2;dashed=1;strokeColor=#A5A5A5;arcSize=8;align=left;verticalAlign=bottom;fontSize=14;fontFamily=Comic Sans MS;" value="&lt;div style=&quot;line-height: 80%;&quot;&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;font&gt;E1 · S1+DEM（23 特征）&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;p&gt;&lt;font&gt;E2 · S2+DEM（41 特征）&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;font&gt;E3 · S1+S2+DEM（63 特征）&lt;/font&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="90" width="190" x="466.67" y="170" as="geometry" />
         </mxCell>
-        <mxCell id="zFA_IR2bCN7L6NYh_0qp-18" edge="1" parent="1" source="zFA_IR2bCN7L6NYh_0qp-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zFA_IR2bCN7L6NYh_0qp-17" value="">
+        <mxCell id="zFA_IR2bCN7L6NYh_0qp-18" edge="1" parent="1" source="zFA_IR2bCN7L6NYh_0qp-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1.005;exitY=0.422;exitDx=0;exitDy=0;" target="zFA_IR2bCN7L6NYh_0qp-17" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="zFA_IR2bCN7L6NYh_0qp-22" connectable="0" parent="zFA_IR2bCN7L6NYh_0qp-18" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=10;" value="4模型" vertex="1">
@@ -29,11 +29,11 @@
         <mxCell id="zFA_IR2bCN7L6NYh_0qp-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontStyle=0;strokeWidth=2;dashed=1;strokeColor=#A5A5A5;arcSize=8;align=left;verticalAlign=bottom;fontSize=14;fontFamily=Comic Sans MS;" value="&lt;div style=&quot;line-height: 80%;&quot;&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;font&gt;E1 · 精简+DEM（27 特征）&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;p&gt;&lt;font&gt;E2 · 精简+DEM+时相差值（31 特征）&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;font&gt;E3 · 精简+DEM+坡度坡向（30 特征）&lt;/font&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="90" width="240" x="466.67" y="300" as="geometry" />
         </mxCell>
-        <mxCell id="zFA_IR2bCN7L6NYh_0qp-24" edge="1" parent="1" source="zFA_IR2bCN7L6NYh_0qp-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zFA_IR2bCN7L6NYh_0qp-23" value="">
+        <mxCell id="zFA_IR2bCN7L6NYh_0qp-24" edge="1" parent="1" source="zFA_IR2bCN7L6NYh_0qp-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.563;exitDx=0;exitDy=0;" target="zFA_IR2bCN7L6NYh_0qp-23" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="zFA_IR2bCN7L6NYh_0qp-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontStyle=0;strokeWidth=2;dashed=1;strokeColor=#A5A5A5;arcSize=8;align=left;verticalAlign=bottom;fontSize=14;fontFamily=Comic Sans MS;" value="&lt;div style=&quot;line-height: 80%;&quot;&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;font&gt;E1 · 精简02+地形（24 特征）&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;p&gt;&lt;font&gt;E2 · 精简03+地形（12 特征）&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;font&gt;xx·&amp;nbsp;&lt;/font&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;线性校准：AGBcorr=a+b×AGBpred&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="90" width="260" x="466.67" y="435" as="geometry" />
+        <mxCell id="zFA_IR2bCN7L6NYh_0qp-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontStyle=0;strokeWidth=2;dashed=1;strokeColor=#A5A5A5;arcSize=8;align=left;verticalAlign=bottom;fontSize=14;fontFamily=Comic Sans MS;" value="&lt;div style=&quot;line-height: 80%;&quot;&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;font&gt;E1 · 精简02+地形（24 特征）&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;p&gt;&lt;font&gt;E2 · 精简03+地形（12 特征）&lt;/font&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="203.33" x="466.67" y="435" as="geometry" />
         </mxCell>
         <mxCell id="zFA_IR2bCN7L6NYh_0qp-7" parent="1" style="shape=partialRectangle;fillColor=none;align=left;verticalAlign=middle;strokeColor=none;spacingLeft=34;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontStyle=1;fontSize=14;" value="01" vertex="1">
           <mxGeometry height="30" width="50" x="406.67" y="170" as="geometry" />
@@ -56,16 +56,16 @@
         <mxCell id="zFA_IR2bCN7L6NYh_0qp-26" edge="1" parent="1" source="zFA_IR2bCN7L6NYh_0qp-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zFA_IR2bCN7L6NYh_0qp-25" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="zFA_IR2bCN7L6NYh_0qp-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontStyle=0;strokeWidth=2;dashed=1;strokeColor=#A5A5A5;arcSize=8;align=left;verticalAlign=bottom;fontSize=14;fontFamily=Comic Sans MS;" value="&lt;div style=&quot;line-height: 80%;&quot;&gt;&lt;p&gt;&lt;font face=&quot;Comic Sans MS&quot;&gt;S2 单源明显强于 S1&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Comic Sans MS&quot;&gt;多源融合有效&lt;/font&gt;&lt;/p&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="zFA_IR2bCN7L6NYh_0qp-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontStyle=0;strokeWidth=2;dashed=1;strokeColor=#A5A5A5;arcSize=8;align=left;verticalAlign=bottom;fontSize=14;fontFamily=Comic Sans MS;" value="&lt;div style=&quot;line-height: 80%;&quot;&gt;&lt;p&gt;&lt;font face=&quot;Comic Sans MS&quot;&gt;S2 单源明显强于&lt;/font&gt;&lt;font face=&quot;Comic Sans MS&quot; style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;S1&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;多源融合有效&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="70" width="140" x="766.67" y="180" as="geometry" />
         </mxCell>
         <mxCell id="zFA_IR2bCN7L6NYh_0qp-40" edge="1" parent="1" source="zFA_IR2bCN7L6NYh_0qp-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zFA_IR2bCN7L6NYh_0qp-39">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="zFA_IR2bCN7L6NYh_0qp-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontStyle=0;strokeWidth=2;dashed=1;strokeColor=#A5A5A5;arcSize=8;align=left;verticalAlign=bottom;fontSize=14;fontFamily=Comic Sans MS;" value="&lt;div style=&quot;line-height: 80%;&quot;&gt;&lt;p&gt;&lt;font face=&quot;Comic Sans MS&quot;&gt;精简到 27 个特征几乎无损&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;font face=&quot;Comic Sans MS&quot;&gt;时相差值没有带来增益&lt;/font&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Comic Sans MS&quot;&gt;地形把逐步回归从“最弱”变成“最优”&lt;/font&gt;&lt;/p&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="90" width="240" x="766.67" y="300" as="geometry" />
+          <mxGeometry height="90" width="230" x="766.67" y="292.5" as="geometry" />
         </mxCell>
-        <mxCell id="zFA_IR2bCN7L6NYh_0qp-19" edge="1" parent="1" source="zFA_IR2bCN7L6NYh_0qp-4" style="curved=1;endArrow=oval;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1.003;exitY=0.813;exitDx=0;exitDy=0;entryX=0.765;entryY=0.008;entryDx=0;entryDy=0;fontColor=#6A6A6A;curveGeometry=1;endFill=0;strokeColor=#4C4C4C;dashed=1;" target="zFA_IR2bCN7L6NYh_0qp-5" value="">
+        <mxCell id="zFA_IR2bCN7L6NYh_0qp-19" edge="1" parent="1" source="zFA_IR2bCN7L6NYh_0qp-4" style="curved=1;endArrow=oval;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1.003;exitY=0.813;exitDx=0;exitDy=0;entryX=0.681;entryY=0.083;entryDx=0;entryDy=0;fontColor=#6A6A6A;curveGeometry=1;endFill=0;strokeColor=#4C4C4C;dashed=1;" target="zFA_IR2bCN7L6NYh_0qp-5" value="">
           <mxGeometry height="50" relative="1" width="50" x="0.1563" as="geometry">
             <Array as="points">
               <mxPoint x="676.67" y="250" />
@@ -75,7 +75,7 @@
             <mxPoint x="736.67" y="260" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="zFA_IR2bCN7L6NYh_0qp-20" edge="1" parent="1" source="zFA_IR2bCN7L6NYh_0qp-5" style="curved=1;endArrow=oval;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1.009;exitY=0.855;exitDx=0;exitDy=0;entryX=0.781;entryY=0.011;entryDx=0;entryDy=0;fontColor=#6A6A6A;curveGeometry=1;endFill=0;strokeColor=#525252;dashed=1;" target="zFA_IR2bCN7L6NYh_0qp-6" value="">
+        <mxCell id="zFA_IR2bCN7L6NYh_0qp-20" edge="1" parent="1" source="zFA_IR2bCN7L6NYh_0qp-5" style="curved=1;endArrow=oval;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1.009;exitY=0.855;exitDx=0;exitDy=0;entryX=0.897;entryY=0.02;entryDx=0;entryDy=0;fontColor=#6A6A6A;curveGeometry=1;endFill=0;strokeColor=#525252;dashed=1;" target="zFA_IR2bCN7L6NYh_0qp-6" value="">
           <mxGeometry height="50" relative="1" width="50" x="0.1362" as="geometry">
             <Array as="points">
               <mxPoint x="726.67" y="390" />
@@ -89,19 +89,96 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="zFA_IR2bCN7L6NYh_0qp-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontStyle=0;strokeWidth=2;dashed=1;strokeColor=#A5A5A5;arcSize=8;align=left;verticalAlign=bottom;fontSize=14;fontFamily=Comic Sans MS;" value="&lt;div style=&quot;line-height: 80%;&quot;&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;font face=&quot;Comic Sans MS&quot; style=&quot;font-size: 13px;&quot;&gt;E1 重新加入RF，并引入ln形式&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;p&gt;&lt;font face=&quot;Comic Sans MS&quot; style=&quot;font-size: 13px;&quot;&gt;随机森林两个形式都最差&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;font face=&quot;Comic Sans MS&quot; style=&quot;font-size: 13px;&quot;&gt;ln 形式只对正则化线性模型有小幅帮助&lt;/font&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Comic Sans MS&quot; style=&quot;font-size: 13px;&quot;&gt;最优仍是“普通形式 + 逐步回归”&lt;/font&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="120" width="230" x="766.67" y="420" as="geometry" />
+          <mxGeometry height="120" width="230" x="766.67" y="415" as="geometry" />
         </mxCell>
         <mxCell id="zFA_IR2bCN7L6NYh_0qp-25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontStyle=0;strokeWidth=2;dashed=1;strokeColor=#A5A5A5;arcSize=8;align=left;verticalAlign=bottom;fontSize=14;fontFamily=Comic Sans MS;" value="&lt;div style=&quot;line-height: 80%;&quot;&gt;&lt;p&gt;模型&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;|&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;R²&amp;nbsp; &amp;nbsp; &amp;nbsp;|&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;RMSE&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;E3 LASSO |&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;0.264 |&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;34.969&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="70" width="190" x="1046.67" y="180" as="geometry" />
         </mxCell>
         <mxCell id="zFA_IR2bCN7L6NYh_0qp-39" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontStyle=0;strokeWidth=2;dashed=1;strokeColor=#A5A5A5;arcSize=8;align=left;verticalAlign=bottom;fontSize=14;fontFamily=Comic Sans MS;" value="&lt;div style=&quot;line-height: 80%;&quot;&gt;&lt;p&gt;模型&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; |&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;R²&amp;nbsp; &amp;nbsp; &amp;nbsp;|&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;RMSE&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;E3 逐步回归|&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;0.307 |&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;33.939&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="70" width="190" x="1046.67" y="310" as="geometry" />
+          <mxGeometry height="70" width="190" x="1046.67" y="302.5" as="geometry" />
         </mxCell>
         <mxCell id="zFA_IR2bCN7L6NYh_0qp-41" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontStyle=0;strokeWidth=2;dashed=1;strokeColor=#A5A5A5;arcSize=8;align=left;verticalAlign=bottom;fontSize=14;fontFamily=Comic Sans MS;" value="&lt;div style=&quot;line-height: 80%;&quot;&gt;&lt;p&gt;模型&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; |&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;R²&amp;nbsp; &amp;nbsp; &amp;nbsp;|&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;RMSE&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;E1 逐步回归|&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;0.308 |&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;33.914&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="70" width="190" x="1046.67" y="445" as="geometry" />
+          <mxGeometry height="70" width="190" x="1046.67" y="440" as="geometry" />
         </mxCell>
-        <mxCell id="zFA_IR2bCN7L6NYh_0qp-43" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontStyle=0;strokeWidth=2;dashed=1;strokeColor=#585858;arcSize=8;" value="线性校准，最终式子？" vertex="1">
-          <mxGeometry height="60" width="190" x="585" y="590" as="geometry" />
+        <mxCell id="MNQrv2f-wecBZdVN5Kb9-3" parent="1" style="shape=table;startSize=0;container=1;collapsible=0;childLayout=tableLayout;fixedHeader=1;tableRender=collapsed;fontSize=10;fontStyle=0;fontFamily=Comic Sans MS;strokeColor=#939393;" value="" vertex="1">
+          <mxGeometry height="60" width="370" x="1010" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="MNQrv2f-wecBZdVN5Kb9-4" parent="MNQrv2f-wecBZdVN5Kb9-3" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontSize=10;fontStyle=0;fontFamily=Comic Sans MS;" value="" vertex="1">
+          <mxGeometry height="30" width="370" as="geometry" />
+        </mxCell>
+        <mxCell id="MNQrv2f-wecBZdVN5Kb9-5" parent="MNQrv2f-wecBZdVN5Kb9-4" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=10;fontStyle=0;fontFamily=Comic Sans MS;" value="&lt;p&gt;S1SU_VV&lt;/p&gt;" vertex="1">
+          <mxGeometry height="30" width="70" as="geometry">
+            <mxRectangle height="30" width="70" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MNQrv2f-wecBZdVN5Kb9-6" parent="MNQrv2f-wecBZdVN5Kb9-4" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=10;fontStyle=0;fontFamily=Comic Sans MS;" value="&lt;p&gt;S2WIN_B11&lt;/p&gt;" vertex="1">
+          <mxGeometry height="30" width="80" x="70" as="geometry">
+            <mxRectangle height="30" width="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MNQrv2f-wecBZdVN5Kb9-7" parent="MNQrv2f-wecBZdVN5Kb9-4" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=10;fontStyle=0;fontFamily=Comic Sans MS;" value="&lt;p&gt;S2WIN_NDVI&lt;/p&gt;" vertex="1">
+          <mxGeometry height="30" width="80" x="150" as="geometry">
+            <mxRectangle height="30" width="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MNQrv2f-wecBZdVN5Kb9-8" parent="MNQrv2f-wecBZdVN5Kb9-4" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=10;fontStyle=0;fontFamily=Comic Sans MS;" value="&lt;p&gt;S2WIN_RVI&lt;/p&gt;" vertex="1">
+          <mxGeometry height="30" width="70" x="230" as="geometry">
+            <mxRectangle height="30" width="70" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MNQrv2f-wecBZdVN5Kb9-9" parent="MNQrv2f-wecBZdVN5Kb9-4" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=10;fontStyle=0;fontFamily=Comic Sans MS;" value="&lt;p&gt;ASPECT_SIN&lt;/p&gt;" vertex="1">
+          <mxGeometry height="30" width="70" x="300" as="geometry">
+            <mxRectangle height="30" width="70" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MNQrv2f-wecBZdVN5Kb9-10" parent="MNQrv2f-wecBZdVN5Kb9-3" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontSize=10;fontStyle=0;fontFamily=Comic Sans MS;" value="" vertex="1">
+          <mxGeometry height="30" width="370" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="MNQrv2f-wecBZdVN5Kb9-11" parent="MNQrv2f-wecBZdVN5Kb9-10" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=10;fontStyle=0;fontFamily=Comic Sans MS;" value="&lt;p&gt;S2SU_NDVI&lt;/p&gt;" vertex="1">
+          <mxGeometry height="30" width="70" as="geometry">
+            <mxRectangle height="30" width="70" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MNQrv2f-wecBZdVN5Kb9-12" parent="MNQrv2f-wecBZdVN5Kb9-10" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=10;fontStyle=0;fontFamily=Comic Sans MS;" value="&lt;p&gt;S2SU_NDVIre5&lt;/p&gt;" vertex="1">
+          <mxGeometry height="30" width="80" x="70" as="geometry">
+            <mxRectangle height="30" width="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MNQrv2f-wecBZdVN5Kb9-13" parent="MNQrv2f-wecBZdVN5Kb9-10" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=10;fontStyle=0;fontFamily=Comic Sans MS;" value="&lt;p&gt;S2SU_GNDVI&lt;/p&gt;" vertex="1">
+          <mxGeometry height="30" width="80" x="150" as="geometry">
+            <mxRectangle height="30" width="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MNQrv2f-wecBZdVN5Kb9-14" parent="MNQrv2f-wecBZdVN5Kb9-10" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=10;fontStyle=0;fontFamily=Comic Sans MS;" value="&lt;p&gt;DEM&lt;/p&gt;" vertex="1">
+          <mxGeometry height="30" width="70" x="230" as="geometry">
+            <mxRectangle height="30" width="70" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MNQrv2f-wecBZdVN5Kb9-15" parent="MNQrv2f-wecBZdVN5Kb9-10" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=10;fontStyle=0;fontFamily=Comic Sans MS;" value="&lt;p&gt;ASPECT_COS&lt;/p&gt;" vertex="1">
+          <mxGeometry height="30" width="70" x="300" as="geometry">
+            <mxRectangle height="30" width="70" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MNQrv2f-wecBZdVN5Kb9-16" edge="1" parent="1" source="zFA_IR2bCN7L6NYh_0qp-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.356;entryY=0.021;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="MNQrv2f-wecBZdVN5Kb9-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MNQrv2f-wecBZdVN5Kb9-17" edge="1" parent="1" source="zFA_IR2bCN7L6NYh_0qp-41" style="edgeStyle=entityRelationEdgeStyle;fontSize=12;html=1;endArrow=ERone;endFill=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;curved=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#626262;dashed=1;" target="MNQrv2f-wecBZdVN5Kb9-18" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="1240" y="480" as="sourcePoint" />
+            <mxPoint x="1350" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MNQrv2f-wecBZdVN5Kb9-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontStyle=0;strokeWidth=2;dashed=1;strokeColor=#585858;arcSize=8;verticalAlign=bottom;align=left;" value="&lt;span style=&quot;font-family: &amp;quot;Comic Sans MS&amp;quot;;&quot;&gt;&lt;font style=&quot;font-size: 13px;&quot;&gt;线性校准 AGB_corr=a+b×AGB_pred&lt;/font&gt;&lt;/span&gt;&lt;div&gt;&lt;p&gt;&lt;font face=&quot;Comic Sans MS&quot;&gt;RMSE 33.91 → 34.69&lt;/font&gt;&lt;/p&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="230" x="1360" y="312.5" as="geometry" />
+        </mxCell>
+        <mxCell id="MNQrv2f-wecBZdVN5Kb9-19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontStyle=0;strokeWidth=2;dashed=1;strokeColor=#585858;arcSize=8;align=left;verticalAlign=bottom;" value="&lt;p&gt;&lt;font style=&quot;font-size: 13px;&quot; face=&quot;Comic Sans MS&quot;&gt;冬 vs 夏 消融&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font style=&quot;font-size: 13px;&quot; face=&quot;Comic Sans MS&quot;&gt;冬季 S2（核心），&lt;/font&gt;&lt;span style=&quot;font-size: 13px; font-family: &amp;quot;Comic Sans MS&amp;quot;; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;夏季 S2（条件补充）&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 13px; font-family: &amp;quot;Comic Sans MS&amp;quot;; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;夏季 S2 光学已饱和：NDVI 夏&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;font-family: &amp;quot;Comic Sans MS&amp;quot;; font-size: 13px; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;0.90&lt;/span&gt;&lt;span style=&quot;font-size: 13px; font-family: &amp;quot;Comic Sans MS&amp;quot;; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;5±0.015，冬 0.652±0.098&lt;/span&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="100" width="380" x="1360" y="419" as="geometry" />
+        </mxCell>
+        <mxCell id="MNQrv2f-wecBZdVN5Kb9-20" edge="1" parent="1" source="zFA_IR2bCN7L6NYh_0qp-41" style="edgeStyle=entityRelationEdgeStyle;fontSize=12;html=1;endArrow=ERone;endFill=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;curved=0;entryX=0.007;entryY=0.338;entryDx=0;entryDy=0;strokeColor=#727272;dashed=1;" target="MNQrv2f-wecBZdVN5Kb9-19" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="1242.33" y="517.5" as="sourcePoint" />
+            <mxPoint x="1375.33" y="420.5" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
