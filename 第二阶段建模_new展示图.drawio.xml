@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="DeepSeek Harness">
   <diagram id="showcase-page-1" name="第二阶段建模展示图">
-    <mxGraphModel dx="1728" dy="1124" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2200" pageHeight="1740" background="#FFFFFF" math="0" shadow="0">
+    <mxGraphModel dx="1452" dy="945" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2200" pageHeight="1740" background="#FFFFFF" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -475,17 +475,17 @@
         <mxCell id="M4k0YRZh2YeizMovXJKY-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1;fontFamily=Microsoft YaHei;fontSize=15;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;shape=note;rotation=0;dashed=1;dashPattern=8 8;" value="样本数 = 290　　全特征数 = 82&lt;br&gt;嵌套10折交叉验证&lt;div&gt;内层5折交叉验证（逐步回归除外）&lt;br&gt;主精度 = 外层 pooled OOF&lt;/div&gt;" vertex="1">
           <mxGeometry height="92" width="310" x="4420" y="2160" as="geometry" />
         </mxCell>
-        <mxCell id="M4k0YRZh2YeizMovXJKY-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontFamily=Microsoft YaHei;fontSize=14;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;rotation=0;dashed=1;dashPattern=8 8;arcSize=14;" value="&lt;div&gt;&lt;font style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;XGBoost&lt;/b&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 20px;&quot;&gt;RMSE 34.1886 |&amp;nbsp;&lt;font&gt;R² 0.3827 |&amp;nbsp;&lt;/font&gt;&lt;font&gt;82 特征&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="90" width="380" x="4850" y="1990" as="geometry" />
+        <mxCell id="M4k0YRZh2YeizMovXJKY-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontFamily=Microsoft YaHei;fontSize=14;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;rotation=0;dashed=1;dashPattern=8 8;arcSize=14;" value="&lt;div&gt;&lt;font style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;XGBoost&lt;/b&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 20px;&quot;&gt;RMSE 34.1886 |&amp;nbsp;&lt;font&gt;R² 0.3827&amp;nbsp;&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="330" x="4850" y="1990" as="geometry" />
         </mxCell>
-        <mxCell id="M4k0YRZh2YeizMovXJKY-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#111111;strokeWidth=1;fontFamily=Microsoft YaHei;fontSize=20;fontColor=#111111;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;rotation=0;fontStyle=0;dashed=1;dashPattern=8 8;" value="&lt;span&gt;&lt;b&gt;RF&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span&gt;RMSE 34.3952 |&amp;nbsp;&lt;/span&gt;&lt;font&gt;R² 0.3752 |&amp;nbsp;&lt;/font&gt;&lt;font&gt;82 特征&lt;/font&gt;" vertex="1">
-          <mxGeometry height="90" width="380" x="4850" y="2104" as="geometry" />
+        <mxCell id="M4k0YRZh2YeizMovXJKY-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#111111;strokeWidth=1;fontFamily=Microsoft YaHei;fontSize=20;fontColor=#111111;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;rotation=0;fontStyle=0;dashed=1;dashPattern=8 8;" value="&lt;span&gt;&lt;b&gt;RF&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span&gt;RMSE 34.3952 |&amp;nbsp;&lt;/span&gt;&lt;font&gt;R² 0.3752&amp;nbsp;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="90" width="330" x="4850" y="2104" as="geometry" />
         </mxCell>
-        <mxCell id="M4k0YRZh2YeizMovXJKY-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontFamily=Microsoft YaHei;fontSize=20;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;rotation=0;dashed=1;dashPattern=8 8;" value="&lt;font&gt;&lt;b&gt;逐步回归&lt;/b&gt;&lt;br&gt;RMSE 34.7793 |&amp;nbsp;&lt;font style=&quot;&quot;&gt;R² 0.3612 |&amp;nbsp;&lt;/font&gt;&lt;font style=&quot;&quot;&gt;13 特征&lt;/font&gt;&lt;/font&gt;" vertex="1">
-          <mxGeometry height="92" width="380" x="4850" y="2222" as="geometry" />
+        <mxCell id="M4k0YRZh2YeizMovXJKY-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontFamily=Microsoft YaHei;fontSize=20;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;rotation=0;dashed=1;dashPattern=8 8;" value="&lt;font&gt;&lt;b&gt;逐步回归&lt;/b&gt;&lt;br&gt;RMSE 34.7793 |&amp;nbsp;&lt;font style=&quot;&quot;&gt;R² 0.3612&amp;nbsp;&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="92" width="330" x="4850" y="2222" as="geometry" />
         </mxCell>
-        <mxCell id="M4k0YRZh2YeizMovXJKY-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontFamily=Microsoft YaHei;fontSize=14;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;dashed=1;dashPattern=8 8;rotation=0;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;&lt;font style=&quot;&quot;&gt;No.6&amp;nbsp;&lt;/font&gt;&lt;b&gt;GBR&lt;/b&gt;&lt;br&gt;RMSE 35.2690 |&amp;nbsp;&lt;font style=&quot;&quot;&gt;R² 0.3431 |&amp;nbsp;&lt;/font&gt;&lt;font style=&quot;&quot;&gt;82 特征&lt;/font&gt;&lt;/font&gt;" vertex="1">
-          <mxGeometry height="80" width="380" x="4850" y="2380" as="geometry" />
+        <mxCell id="M4k0YRZh2YeizMovXJKY-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontFamily=Microsoft YaHei;fontSize=14;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;dashed=1;dashPattern=8 8;rotation=0;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;&lt;font style=&quot;&quot;&gt;No.6&amp;nbsp;&lt;/font&gt;&lt;b&gt;GBR&lt;/b&gt;&lt;br&gt;RMSE 35.2690 |&amp;nbsp;&lt;font style=&quot;&quot;&gt;R² 0.3431&amp;nbsp;&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="330" x="4850" y="2380" as="geometry" />
         </mxCell>
         <mxCell id="M4k0YRZh2YeizMovXJKY-25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1;fontFamily=Microsoft YaHei;fontSize=14;align=center;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;rotation=0;" value="&lt;font&gt;&lt;b style=&quot;&quot;&gt;① 全82调参&lt;/b&gt;&lt;br&gt;内层 5 折CV&lt;br&gt;&lt;font style=&quot;&quot;&gt;全特征在训练折拟合一次&lt;/font&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry height="90" width="192.5" x="5622.5" y="2300" as="geometry" />
